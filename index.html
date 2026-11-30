@@ -221,7 +221,24 @@ color: #1E5AA8;
 padding: 12px;
 margin-bottom: 0;
 }
+    
+  footer a:link {
+  color: #FFDB58;
+  text-decoration: underline;
+}
 
+footer a:visited {
+  color: #FFF3C4;
+}
+
+footer a:hover {
+  color: #FFFFFF;
+}
+
+footer a:active {
+  color: #800020;
+}
+  
 ul {
 font-weight: 300;
 margin: 0;
@@ -297,7 +314,27 @@ font-style: italic;
 color: #800020;
 margin-top: 30px;
 }
-  
+
+footer {
+  background-color: #111111;
+  color: #E6E6D8;
+  padding: 20px;
+  text-align: center;
+}
+
+ table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background-color: #FFF3C4;
+  border: 3px solid black;
+}
+
+th, td {
+  border: 2px solid black;
+  padding: 8px;
+  text-align: left;
+}
 </style>
 </head>
 <body>
@@ -308,6 +345,7 @@ margin-top: 30px;
 <h1>The Gentle Art of </h1>
 <h2>Martial Arts</h2>
 </header>
+  
   
   <ul>
   <li><a href="#why">Why</a></li>
@@ -323,7 +361,7 @@ margin-top: 30px;
 
 <div class="why-heading">
 <p class="small-title">MY JOURNEY</p>
-<h3>Why BJJ Or Judo?</h3>
+  <h3><strong>Why BJJ Or Judo?</strong></h3>
 </div>
 
 <div class="why-text">
@@ -352,7 +390,7 @@ gained a lot of benefits.
 
 <div class="why-quote">
 "Progress comes from showing up,
-learning and never giving up."
+  learning and <em>never</em> giving up."
 </div>
 
 </div>
@@ -372,7 +410,7 @@ Group Picture of where I used to train
 </p>
 </div>
 <div class="image-box">
-<img src="Loss.jpeg" width"1632" height"1094" alt="Lost at my final fight">
+<img src="Loss.jpeg" width="1632" height="1094" alt="Lost at my final fight">
 <p>
 My first loss at a big competition
 </p>
@@ -401,7 +439,7 @@ Group picutre with the UW Judo club after my first competition
   
   
 <div class="main-content box-two" id="bjj">
-<h4>What is BJJ</h4>
+<h4><a href="https://www.kingzkimonos.ca/blogs/news/what-is-bjj?srsltid=AY6E962xHt98tLnH9hcorl7INZGtfdP9mse0hl9rSZzJ042ApPNLyqwT&shpxid=c5eb1c4d-9b32-4500-aaba-2a9ba3755ffa">What is BJJ</a></h4>
 <div class="bjj-grid">
 <div class="bjj-col">
 <h5>01 CONTROL</h5>
@@ -420,9 +458,8 @@ Group picutre with the UW Judo club after my first competition
 </div>
 </div>
   
-  
 <div class="main-content box-three" id="judo">
-<h4>What is Judo</h4>
+<h4><a href="https://ijf.org/page/history-and-culture/37/judo-what-is-it-all-about">What is Judo</a></h4>
 <div class="judo-grid">
 <div class="judo-col">
 <h5>01 THROW</h5>
@@ -437,9 +474,36 @@ Group picutre with the UW Judo club after my first competition
 <div class="judo-col">
 <h5>03 SUBMIT</h5>
 <p>Apply a choke or an armlock until your opponent taps out.</p>
+  </div>
+  </div>
+  
+  <table>
+    <tr>
+      <th>Aspect</th>
+      <th>BJJ</th>
+      <th>Judo</th>
+    </tr>
+    <tr>
+      <td>Focus</td>
+      <td>Ground control &amp; submissions</td>
+      <td>Throws &amp; pins</td>
+    </tr>
+    <tr>
+      <td>My Belt</td>
+      <td>Blue Belt</td>
+      <td>Orange Belt</td>
+    </tr>
+  </table>
 </div>
-</div>
-</div>
-</div>
+
+
+
+  
+    <footer>
+  <p>The Gentle Art of Martial Arts</p>
+  <p>
+    Made By <a href="mailto:a347lee@uwaterloo.ca">@Andy Lee</a>
+      </p>
+</footer>
 </body>
 </html>
