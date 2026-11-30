@@ -76,14 +76,15 @@ width: 100%;
 padding: 25px;
 background-color: #E6E6D8;
 color: black;
+font-size: 20px;
 }
 
 
 .main-content h3 {
-font-size: 1.2em;
 border-bottom: 2px solid black;
 padding-bottom: 8px;
 font-family: "Quattrocento";
+font-size: 30px;
 }
 
 
@@ -154,8 +155,8 @@ padding-top: 12px;
 
 
 .bjj-col h5 {
-margin: 0 0 10px 0;
-font-size: 1.1em;
+margin: 5px;
+font-size: 20px;
 color: #800020;
 font-family: "Quattrocento";
 }
@@ -163,6 +164,7 @@ font-family: "Quattrocento";
 
 .bjj-col p {
 margin: 0;
+font-size: 20px;
 }
 
   .judo-grid{
@@ -179,8 +181,8 @@ padding-top: 12px;
 
 
 .judo-col h5 {
-margin: 0 0 10px 0;
-font-size: 1.1em;
+margin: 5px;
+font-size: 20px;
 color: #800020;
 font-family: "Quattrocento";
 }
@@ -188,6 +190,7 @@ font-family: "Quattrocento";
 
 .judo-col p {
 margin: 0;
+font-size: 20px;
 }
 
 .personal-career{
@@ -222,7 +225,7 @@ display: inline-block;
 ul li a{
 display: block; 
 padding: 0px 20px;
-font-size: 16px;
+font-size: 20px;
 color: #654321;
 text-decoration: none;
 }
@@ -232,6 +235,53 @@ background-color: black;
 color: white;
 }
   
+.why-section {
+min-height: 420px;
+padding: 55px;
+}
+
+.why-layout {
+display: grid;
+grid-template-columns: 40% 55%;
+gap: 50px
+}
+
+.why-heading h3 {
+font-size: 48px;
+line-height: 1.2;
+margin-top: 10px;
+border-bottom: 3px solid black;
+padding-bottom: 20px;
+font-family: "Quattrocento";
+}
+
+.small-title {
+font-family: "Oswald";
+font-size: 16px;
+letter-spacing: 3px;
+color: #800020;
+font-weight: 600;
+}
+
+.why-text {
+padding-top: 30px;
+}
+
+.why-text p {
+font-size: 20px;
+line-height: 1.8;
+margin-bottom: 25px;
+}
+
+.why-quote {
+border-left: 4px solid #800020;
+padding: 15px 20px;
+font-family: "Quattrocento";
+font-size: 21px;
+font-style: italic;
+color: #800020;
+margin-top: 30px;
+}
   
 </style>
 </head>
@@ -252,12 +302,47 @@ color: white;
   <li><a href="#judo">What is Judo</a></li>
 </ul>
 
-<div class="main-content" id="why">
+<div class="main-content why-section" id="why">
+
+<div class="why-layout">
+
+<div class="why-heading">
+<p class="small-title">MY JOURNEY</p>
 <h3>Why BJJ Or Judo?</h3>
-<p>I started BJJ at the age of 16 after hearing about it from a friend</p>
-<p>Write here</p>
 </div>
+
+<div class="why-text">
+
+<p>
+I started Brazilian Jiu-Jitsu at the age of 16
+after hearing about it from a friend. At first,
+I was curious about the sport and wanted to
+experience something new.
+</p>
+
+<p>
+As I continued training, martial arts became
+more than just a hobby. Through competitions,
+difficult training sessions and earning my blue
+belt, I learned discipline, patience and the
+importance of never giving up.
+</p>
   
+<p>
+With thoughts of quititng at certain times,
+I perservered through, which allowed me to
+reach the next level of the sport and
+gained a lot of benefits.
+</p>
+
+<div class="why-quote">
+"Progress comes from showing up,
+learning and never giving up."
+</div>
+
+</div>
+</div>
+</div>
 <div class="grid container" id="pictures">
 <div class="image-box">
 <img src="Famous Fighter.jpeg" alt="Picture with Famous BJJ fighter Andy Murasaki">
@@ -294,7 +379,7 @@ Picture with my Professors Rodrigo Caporal and Nosh Khan
 </div>
   
   
-<div class="main-content box-two" id="What is BJJ">
+<div class="main-content box-two" id="bjj">
 <h4>What is BJJ</h4>
 <div class="bjj-grid">
 <div class="bjj-col">
@@ -315,7 +400,7 @@ Picture with my Professors Rodrigo Caporal and Nosh Khan
 </div>
   
   
-<div class="main-content box-three" id="What is Judo">
+<div class="main-content box-three" id="judo">
 <h4>What is Judo</h4>
 <div class="judo-grid">
 <div class="judo-col">
