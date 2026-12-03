@@ -222,6 +222,13 @@ color: #FFA500;
 padding: 12px;
 margin-bottom: 0;
 }
+  ul li a{
+display: block; 
+padding: 0px 20px;
+font-size: 20px;
+color: #FFF3C4;
+text-decoration: none;
+}
     
 
 footer a:link {
@@ -241,6 +248,11 @@ footer a:active {
   color: #800020;
 }
   
+
+ul li a:hover{
+background-color: black;
+color: #FFDB58;
+}
 .main-content h4 a:link {
   color: black;
 }
@@ -256,6 +268,7 @@ footer a:active {
 .main-content h4 a:active {
   color: #FFDB58;
 }
+
   
 ul {
 font-weight: 300;
@@ -272,18 +285,7 @@ ul li{
 display: inline-block;
 }
 
-ul li a{
-display: block; 
-padding: 0px 20px;
-font-size: 20px;
-color: #FFF3C4;
-text-decoration: none;
-}
 
-ul li a:hover{
-background-color: black;
-color: #FFDB58;
-}
   
 .why-section {
 min-height: 420px;
@@ -340,7 +342,7 @@ footer {
   text-align: center;
 }
 
- .table {
+ table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 25px;
@@ -348,15 +350,48 @@ footer {
   border: 3px solid black;
 }
   
+  
 th, td {
   border: 2px solid black;
   padding: 8px;
   text-align: left;
 }
   
-.box-four{
-  background-color: #DCE6F2;
+    .table-two {
+  background-color: #E6E6D8;
 }
+
+  
+  table:hover {
+  background-color: #EAF2FA;
+}
+  table:active{
+      background-color: #C5D9EE;
+  }
+  
+  .table-two:hover{
+    background-color: #FFF9DF;
+  }
+  
+  .table-two:active{
+    background-color: #FFE89E;
+}
+  
+  .box-four{
+width: 100%;
+padding: 25px;
+background-color: #E6E6D8;
+color: black;
+font-size: 20px;
+  }
+  
+  .box-four h3{
+    border-bottom: 2px solid black;
+    padding-bottom: 8px;
+    font-family: "Quattrocento";
+    font-size: 30px;
+  }
+  
 
 
 </style>
@@ -501,7 +536,6 @@ Group picutre with the UW Judo club after my first competition
 <p>Apply a choke or an armlock until your opponent taps out.</p>
   </div>
   </div>
-  
   <table>
     <tr>
       <th>Aspect</th>
@@ -521,9 +555,51 @@ Group picutre with the UW Judo club after my first competition
   </table>
 </div>
   
+  <div class="box-four">
+    <h3>Favorite Submissions or Throws</h3>
+    <table class="table-two">
+      <tr>
+      <th>Aspect</th>
+      <th>Throws / Takedowns</th>
+      <th>Submissions</th>
+    </tr>
+    <tr>
+      <td><strong>Judo</strong></td>
+      <td>Seoi Nage</td>
+      <td>Jūji-jime</td>
+    </tr>
+      <tr>
+      <td></td>
+        <td>Uchi Mata</td>
+        <td>Okuri-eri-jime</td>
+      </tr>
+      <tr>
+      <td></td>
+        <td>Sode Tsurikomi Goshi </td>
+        <td>Sode-guruma-jime</td>
+      </tr>
 
+    <tr>
+      <td><strong>BJJ</strong></td>
+      <td>Single Leg</td>
+      <td>Triangle Choke</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Ankle Pick</td>
+      <td>Arm Bar</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Foot Sweeps</td>
+      <td>D'Arce Choke</td>
+    </tr>
+      
+  </table>
+</div>
+    
+    
 
-  
     <footer>
   <p>The Gentle Art of Martial Arts</p>
   <p>
